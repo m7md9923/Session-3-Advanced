@@ -1,6 +1,7 @@
 ﻿using System.Collections;
 using Demo.Dictionary;
 using Demo.HashTable;
+using StringComparer = Demo.SortedDictionary.StringComparer;
 
 namespace Demo;
 
@@ -218,7 +219,53 @@ class Program
         
 
         #endregion
-        
+
+        #region SortedList
+
+        // SortedList<string, int> phoneBook = new(new StringComparer())
+        // {
+        //     {"mohamed" , 123},
+        //     {"ahmed" , 456},
+        //     {"ali" , 789},
+        //     {"zaki" , 999}
+        // };
+        //
+        // SortedList<Employee, int> employees = new SortedList<Employee, int>()
+        // {
+        //     { new Employee(10, "mohamed", 1000), 1 },
+        //     { new Employee(20, "ahmed", 2000), 2 },
+        //     { new Employee(30, "ali", 3000), 3 }
+        // };
+        //
+        // foreach (Employee employee in employees.Keys)
+        //     Console.WriteLine($"{employee} ");
+        // Console.WriteLine();
+        //
+        // // Index 
+        // // [Get Val At index], [Get Key At Index], [Set Val At Index]
+        //
+        // phoneBook.GetValueAtIndex(1);
+        // phoneBook.SetValueAtIndex(1 , 1000);
+        //
+        // Dictionary<string, int> tempDic = new Dictionary<string, int>()
+        // {
+        //     ["Mariam"] = 123,
+        //     ["Samar"] = 456,
+        //     ["Ahmed"] = 789,
+        //     ["Zaki"] = 1000
+        // };
+        //
+        // phoneBook = new SortedList<string, int>(tempDic);
+        //
+        // foreach (KeyValuePair<string, int> item in phoneBook)
+        // {
+        //     Console.Write($"{item.Key} ==> ");
+        //     Console.WriteLine($"{item.Value} ");
+        // }
+        //
+        // Console.WriteLine();
+        //
+        #endregion
 
         #endregion
     }
