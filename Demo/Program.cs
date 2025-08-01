@@ -187,34 +187,34 @@ class Program
         // soreted based on key asc [default]
         // Op O(log n)
 
-        SortedDictionary<string, int> phoneBook = new(new Demo.SortedDictionary.StringComparer())
-        {
-            {"mohamed" , 111},
-            {"ahmed" , 222},
-            {"ali" , 333},
-            {"zaki" , 444},
-        };
-        foreach (KeyValuePair<string ,int> item in phoneBook)
-            Console.WriteLine($"{item} ");
-        Console.WriteLine();
-
-        SortedDictionary<Employee, int> employees = new()
-        {
-            { new Employee(10, "mohamed", 1000), 1 },
-            { new Employee(20, "ahmed", 2000), 2 },
-            { new Employee(30, "ali", 3000), 3 },
-            { new Employee(10, "zaki", 4000), 4 }
-        };
-        
-        foreach (KeyValuePair<Employee, int> item in employees)
-            Console.WriteLine($"{item.Key} ");
-        Console.WriteLine();
-        
-        
-        employees.Remove(new Employee(10, "mohamed", 1000));
-        employees.Remove(new Employee(20, "ahmed", 2000) , out int val);
-        Console.WriteLine($"value ==> {val}");
-        
+        // SortedDictionary<string, int> phoneBook = new(new Demo.SortedDictionary.StringComparer())
+        // {
+        //     {"mohamed" , 111},
+        //     {"ahmed" , 222},
+        //     {"ali" , 333},
+        //     {"zaki" , 444},
+        // };
+        // foreach (KeyValuePair<string ,int> item in phoneBook)
+        //     Console.WriteLine($"{item} ");
+        // Console.WriteLine();
+        //
+        // SortedDictionary<Employee, int> employees = new()
+        // {
+        //     { new Employee(10, "mohamed", 1000), 1 },
+        //     { new Employee(20, "ahmed", 2000), 2 },
+        //     { new Employee(30, "ali", 3000), 3 },
+        //     { new Employee(10, "zaki", 4000), 4 }
+        // };
+        //
+        // foreach (KeyValuePair<Employee, int> item in employees)
+        //     Console.WriteLine($"{item.Key} ");
+        // Console.WriteLine();
+        //
+        //
+        // employees.Remove(new Employee(10, "mohamed", 1000));
+        // employees.Remove(new Employee(20, "ahmed", 2000) , out int val);
+        // Console.WriteLine($"value ==> {val}");
+        //
         
 
         #endregion
