@@ -1,6 +1,6 @@
 ﻿namespace Demo.Dictionary;
 
-internal class Employee
+internal class Employee : IComparable<Employee>
 {
 
     public int Id { get; set; }
@@ -17,5 +17,11 @@ internal class Employee
     {
         return $"{Id}, {Name}, {Salary}";
     }
-    
+
+    public int CompareTo(Employee? other)
+    {
+        if (ReferenceEquals(this, other)) return 0;
+        if (other is null) return 1;
+        return Id.CompareTo(other.Id);
+    }
 }

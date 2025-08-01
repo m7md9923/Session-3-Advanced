@@ -93,92 +93,132 @@ class Program
         #endregion
         
         #region Dictionary 
-        Dictionary<string, int> phoneBook = new Dictionary<string, int>();
-        Console.WriteLine($"count ==> {phoneBook.Count}");
         
+        // Dictionary<string, int> phoneBook = new Dictionary<string, int>();
+        // Console.WriteLine($"count ==> {phoneBook.Count}");
+        //
+        //
+        // phoneBook.Add("mohamed", 123);
+        // phoneBook.Add("ahmed", 456);
+        // phoneBook.Add("ali", 789);
+        //
+        // foreach (KeyValuePair<string, int> item in phoneBook)
+        //     Console.WriteLine($"{item} ");
+        // Console.WriteLine();
+        //
+        // Dictionary<string, int> phoneBook02 = new(new StringEqualityComparerGeneric())
+        // {
+        //     ["mohamed"] = 123,
+        //     ["ahmed"] = 456,
+        //     ["ali"] = 789
+        // };
+        // //phoneBook02.Add("MoHamEd", 123); // invalid
+        //
+        // foreach (var item in phoneBook02)
+        //     Console.WriteLine($"{item} ");
+        // Console.WriteLine();    
+        //
+        // foreach (var item in phoneBook02)
+        //     Console.WriteLine($"{item.Key} ");
+        // Console.WriteLine();
+        //
+        // foreach (var item in phoneBook02)
+        //     Console.WriteLine($"{item.Value} ");
+        // Console.WriteLine();
+        //
+        //
+        // foreach (int item in phoneBook02.Values)
+        //     Console.WriteLine($"{item} ");
+        // Console.WriteLine();
+        //
+        // bool res = phoneBook02.TryGetValue("ahmed", out int value);
+        // Console.WriteLine($"res");
+        // Console.WriteLine($"ahmed ==> {value}");
+        //
+        // bool res2 = phoneBook02.TryAdd("amany", 1000);
+        // Console.WriteLine($"res2");
+        // Console.WriteLine($"amany ==> {phoneBook02["amany"]}");
+        //
+        // // ContainsKey , ContainsVlaue
+        //
+        // if (!phoneBook02.ContainsKey("mohamed"))
+        // {
+        //     phoneBook02["mohamed"] = 123;
+        // }
+        //
+        // phoneBook02.ContainsValue(123);
+        //
+        // // remove
+        // phoneBook02.Remove("ahmed");
+        // Console.WriteLine("after remove : ");
+        //
+        // foreach (var item in phoneBook02)
+        //     Console.WriteLine($"{item} ");
+        // Console.WriteLine(); 
+        //
+        // phoneBook02.Remove("mohamed" , out int val);
+        // Console.WriteLine($"value ==> {val}");
+        //
+        //
+        // Employee emp1 =  new Employee(10 , "mohamed" , 1000);
+        // Employee emp2 =  new Employee(20 , "ahmed" , 2000);
+        // Employee emp3 =  new Employee(30 , "ali" , 3000);
+        // Employee emp4 =  new Employee(10 , "zaki" , 4000);
+        //
+        // Dictionary<Employee, int> employss = new()
+        // {
+        //     [emp1] = 1,
+        //     [emp2] = 2,  
+        //     [emp3] = 3,
+        //     [emp4] = 4,
+        // };
+        //
+        //
+        // foreach (var item in employss)
+        //     Console.WriteLine($"{item.Key} ");
+        // Console.WriteLine();
+        //
+
+        #endregion
+
+        #region SortedDictionary
         
-        phoneBook.Add("mohamed", 123);
-        phoneBook.Add("ahmed", 456);
-        phoneBook.Add("ali", 789);
-        
-        foreach (KeyValuePair<string, int> item in phoneBook)
+        // based on BST
+        // soreted based on key asc [default]
+        // Op O(log n)
+
+        SortedDictionary<string, int> phoneBook = new(new Demo.SortedDictionary.StringComparer())
+        {
+            {"mohamed" , 111},
+            {"ahmed" , 222},
+            {"ali" , 333},
+            {"zaki" , 444},
+        };
+        foreach (KeyValuePair<string ,int> item in phoneBook)
             Console.WriteLine($"{item} ");
         Console.WriteLine();
 
-        Dictionary<string, int> phoneBook02 = new(new StringEqualityComparerGeneric())
+        SortedDictionary<Employee, int> employees = new()
         {
-            ["mohamed"] = 123,
-            ["ahmed"] = 456,
-            ["ali"] = 789
+            { new Employee(10, "mohamed", 1000), 1 },
+            { new Employee(20, "ahmed", 2000), 2 },
+            { new Employee(30, "ali", 3000), 3 },
+            { new Employee(10, "zaki", 4000), 4 }
         };
-        //phoneBook02.Add("MoHamEd", 123); // invalid
-
-        foreach (var item in phoneBook02)
-            Console.WriteLine($"{item} ");
-        Console.WriteLine();    
         
-        foreach (var item in phoneBook02)
+        foreach (KeyValuePair<Employee, int> item in employees)
             Console.WriteLine($"{item.Key} ");
         Console.WriteLine();
         
-        foreach (var item in phoneBook02)
-            Console.WriteLine($"{item.Value} ");
-        Console.WriteLine();
         
-
-        foreach (int item in phoneBook02.Values)
-            Console.WriteLine($"{item} ");
-        Console.WriteLine();
-        
-        bool res = phoneBook02.TryGetValue("ahmed", out int value);
-        Console.WriteLine($"res");
-        Console.WriteLine($"ahmed ==> {value}");
-        
-        bool res2 = phoneBook02.TryAdd("amany", 1000);
-        Console.WriteLine($"res2");
-        Console.WriteLine($"amany ==> {phoneBook02["amany"]}");
-        
-        // ContainsKey , ContainsVlaue
-
-        if (!phoneBook02.ContainsKey("mohamed"))
-        {
-            phoneBook02["mohamed"] = 123;
-        }
-        
-        phoneBook02.ContainsValue(123);
-        
-        // remove
-        phoneBook02.Remove("ahmed");
-        Console.WriteLine("after remove : ");
-        
-        foreach (var item in phoneBook02)
-            Console.WriteLine($"{item} ");
-        Console.WriteLine(); 
-        
-        phoneBook02.Remove("mohamed" , out int val);
+        employees.Remove(new Employee(10, "mohamed", 1000));
+        employees.Remove(new Employee(20, "ahmed", 2000) , out int val);
         Console.WriteLine($"value ==> {val}");
         
         
-        Employee emp1 =  new Employee(10 , "mohamed" , 1000);
-        Employee emp2 =  new Employee(20 , "ahmed" , 2000);
-        Employee emp3 =  new Employee(30 , "ali" , 3000);
-        Employee emp4 =  new Employee(10 , "zaki" , 4000);
-
-        Dictionary<Employee, int> employss = new()
-        {
-            [emp1] = 1,
-            [emp2] = 2,  
-            [emp3] = 3,
-            [emp4] = 4,
-        };
-        
-        
-        foreach (var item in employss)
-            Console.WriteLine($"{item.Key} ");
-        Console.WriteLine();
-        
 
         #endregion
+        
 
         #endregion
     }
