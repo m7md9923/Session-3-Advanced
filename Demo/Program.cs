@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using Demo.Dictionary;
+using Demo.HashSet;
 using Demo.HashTable;
 using StringComparer = Demo.SortedDictionary.StringComparer;
 
@@ -266,6 +267,86 @@ class Program
         // Console.WriteLine();
         //
         #endregion
+
+        #region HashSet
+
+        // HashSet<string> names = new HashSet<string>(new StringEqualityComparerGeneric());
+        // Console.WriteLine($"Count ==> {names.Count} , Capacity ==> {names.Capacity} ");
+        // names.Add("mohamed");
+        // Console.WriteLine($"Count ==> {names.Count} , Capacity ==> {names.Capacity} ");
+        // names.Add("ahmed"); 
+        // names.Add("ali");
+        // names.Add("zaki");
+        // Console.WriteLine($"Count ==> {names.Count} , Capacity ==> {names.Capacity} ");
+        // names.Add("zaki"); // not added but not throw exception
+        //
+        // foreach(string name in names)
+        //     Console.WriteLine($"{name} ");
+        // Console.WriteLine();
+        //
+        // HashSet<Employee> employees = new HashSet<Employee>();
+        // employees.Add(new Employee(10, "mohamed", 1000));
+        // employees.Add(new Employee(20, "ahmed", 2000));
+        // employees.Add(new Employee(30, "ali", 3000));
+        // employees.Add(new Employee(10, "zaki", 4000));
+        // employees.Add(new Employee(10, "mohamed", 1000));
+        //
+        // foreach(Employee employee in employees)
+        //     Console.WriteLine($"{employee} ");
+        // Console.WriteLine();
+        //
+        // HashSet<Car> cars = new HashSet<Car>();
+        // cars.Add(new Car(10, "BMW", 1000)); 
+        // cars.Add(new Car(20, "Audi", 2000));
+        // cars.Add(new Car(20, "Audi", 2000));
+        // cars.Add(new Car(10, "BMW", 1000));
+        //
+        // foreach(var car in cars)
+        //     Console.WriteLine($"{car} ");
+        // Console.WriteLine();
+        //
+        //
+        // // ISet<T>
+        //
+        // HashSet<int> numbers01 = [1, 2, 3, 4, 5];
+        // HashSet<int> numbers02 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        // numbers01.Add(100);
+        //
+        // Console.WriteLine($"numbers01");
+        // foreach (int number in numbers01)
+        //     Console.WriteLine($"{number} ");
+        // Console.WriteLine();
+        //
+        // Console.WriteLine($"numbers02");
+        // foreach (int number in numbers02)
+        //     Console.WriteLine($"{number} ");
+        // Console.WriteLine();
+        //
+        // numbers01.UnionWith(numbers02); // concate together without duplicates
+        //
+        // numbers01.IntersectWith(numbers02); // intersection
+        //
+        // numbers01.ExceptWith(numbers02); // difference
+        //
+        // numbers01.SymmetricExceptWith(numbers02); // symmetric difference
+        //
+        // bool res = numbers01.SetEquals(numbers02); // true or false
+        //
+        // Console.WriteLine($"res ==> {res}");
+        //
+        // numbers01.IsProperSubsetOf(numbers02);
+        // numbers01.IsProperSupersetOf(numbers02); 
+        // numbers01.IsSubsetOf(numbers02); 
+        // numbers01.IsSupersetOf(numbers02); 
+        //
+        // numbers01.Overlaps(numbers02);
+        //
+        //
+
+
+
+        #endregion
+        
 
         #endregion
     }
