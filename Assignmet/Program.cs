@@ -20,6 +20,16 @@ class Program
     }
     
     
+    public static Dictionary<int,int> CountFrequencies(int[] arr) {
+        var freq = new Dictionary<int,int>();
+        foreach (int x in arr) {
+            if (freq.ContainsKey(x))
+                freq[x]++;
+            else
+                freq[x] = 1;
+        }
+        return freq;
+    }
 
 
     #endregion
@@ -38,6 +48,15 @@ class Program
 
         #endregion
         
+        #region Question 2
+        
+        // int[] nums = {1,2,1,4,2,6,4,8,6,10};
+        // Dictionary<int,int> freq = CountFrequencies(nums);
+        // foreach (var (key,value) in freq) 
+        //     Console.WriteLine($"{key} : {value}");
+        // Console.WriteLine();
+        
+        #endregion
         #endregion
     }
 }
