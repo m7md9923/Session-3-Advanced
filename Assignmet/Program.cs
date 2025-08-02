@@ -201,7 +201,16 @@ class Program
 
         #endregion
         
+        #region Question 8
 
+        // List<int> data = new() { 1, 2, 2, 3, 4, 4, 5 };
+        // HashSet<int> table = new(data);
+        //
+        // foreach (int x in table)
+        //     Console.WriteLine(x);
+
+        #endregion
+        
         #endregion
     }
 }
