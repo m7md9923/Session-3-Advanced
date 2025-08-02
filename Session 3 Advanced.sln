@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Session 3 Advanced", "Session 3 Advanced\Session 3 Advanced.csproj", "{319E0942-6026-4167-9D39-501347EEF3AF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignmet", "Assignmet\Assignmet.csproj", "{4B03E863-EA38-4745-B129-769C2024185C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{319E0942-6026-4167-9D39-501347EEF3AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{319E0942-6026-4167-9D39-501347EEF3AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{319E0942-6026-4167-9D39-501347EEF3AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B03E863-EA38-4745-B129-769C2024185C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B03E863-EA38-4745-B129-769C2024185C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B03E863-EA38-4745-B129-769C2024185C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B03E863-EA38-4745-B129-769C2024185C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
