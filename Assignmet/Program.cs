@@ -228,6 +228,18 @@ class Program
         //     Console.WriteLine($"{e.Key} => {e.Value}");
 
         #endregion
+
+        #region Question 10
+
+        // HashSet<int> set1 = new() { 1, 2, 3 };
+        // HashSet<int> set2 = new() { 3, 4, 5 };
+        //
+        // set1.UnionWith(set2); 
+        //
+        // foreach (int x in set1)
+        //     Console.WriteLine(x);
+
+        #endregion
         
         
         #endregion
