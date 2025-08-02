@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using System.Collections;
+using System.Text;
 
 namespace Assignmet;
 
@@ -185,6 +186,22 @@ class Program
 
         #endregion
         
+        #region Question 7
+
+        // SortedList<int, string> employees = new()
+        // {
+        //     [1] = "Ali",
+        //     [3] = "Sara",
+        //     [2] = "Omar"
+        // };
+        //
+        // foreach (var kv in employees)
+        //     Console.WriteLine($"{kv.Key} => {kv.Value}");
+        //
+
+        #endregion
+        
+
         #endregion
     }
 }
