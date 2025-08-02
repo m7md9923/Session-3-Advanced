@@ -31,7 +31,26 @@ class Program
         return freq;
     }
 
+    public static void PrintKeysForValue(Dictionary<string,string> table, string targetValue)
+    {
+        var matches = table
+            .Where(kv => kv.Value == targetValue)
+            .Select(kv => kv.Key)
+            .ToList();
 
+        if (matches.Count > 0)
+        {
+            foreach (var key in matches)
+                Console.WriteLine(key);
+        }
+        else
+        {
+            Console.WriteLine("Key not found");
+        }
+    }
+
+    
+    
     #endregion
 
     static void Main(string[] args)
@@ -57,6 +76,23 @@ class Program
         // Console.WriteLine();
         
         #endregion
+
+        #region Question 3
+        
+        // var dict = new Dictionary<string,string> {
+        //     ["key1"] = "aa",
+        //     ["key2"] = "bb",
+        //     ["key3"] = "aa"
+        // };
+        //
+        // Console.Write("Enter value to search: ");
+        // string target = Console.ReadLine()?.Trim() ?? "";
+        //
+        // PrintKeysForValue(dict, target);
+
+
+        #endregion
+        
         #endregion
     }
 }
