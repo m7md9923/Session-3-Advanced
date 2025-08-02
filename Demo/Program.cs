@@ -2,6 +2,7 @@
 using Demo.Dictionary;
 using Demo.HashSet;
 using Demo.HashTable;
+using Demo.SortedSet;
 using StringComparer = Demo.SortedDictionary.StringComparer;
 
 namespace Demo;
@@ -346,7 +347,69 @@ class Program
 
 
         #endregion
-        
+
+        #region SortedSet
+        //
+        // SortedSet<int> numbers = new SortedSet<int>(new IntComparer());
+        // numbers.Add(10);
+        // numbers.Add(20);    
+        // numbers.Add(8);
+        // numbers.Add(5);
+        // numbers.Add(15);
+        //
+        // foreach (int number in numbers)
+        //     Console.WriteLine($"{number} ");
+        // Console.WriteLine();
+        //
+        // List<int> reverednumbers =  numbers.Reverse().ToList();
+        //
+        // foreach (int number in reverednumbers)
+        //     Console.WriteLine($"{number} ");
+        // Console.WriteLine();
+        //
+        // // Max , Min Props
+        //
+        // int max = numbers.Max;
+        // int min = numbers.Min;
+        // Console.WriteLine($"max ==> {max}");
+        // Console.WriteLine($"min ==> {min}");
+        // Console.WriteLine();
+        //
+        // SortedSet<int> rangedNums = numbers.GetViewBetween(10 , 20);
+        //
+        // foreach (int number in rangedNums)
+        //     Console.WriteLine($"{number} ");
+        // Console.WriteLine();
+        //
+        //
+        // SortedSet<Car> cars = new()
+        // {
+        //     new Car(10, "BMW", 1000),
+        //     new Car(20, "Audi", 2000),
+        //     new Car(20, "Audi", 2000),
+        //     new Car(10, "BMW", 500)
+        // };
+        //
+        // foreach (var car in cars)
+        //     Console.WriteLine($"{car} ");
+        // Console.WriteLine();
+        //
+        // Car? mn = cars.Min;
+        // Car? mx = cars.Max;
+        //
+        // Console.WriteLine($"Min Car ==> {mn}"); // mn speed
+        // Console.WriteLine($"Max Car ==> {mx}");  // mx speed
+        // Console.WriteLine();
+        //
+        //
+        // SortedSet<Car> rangedCars = cars.GetViewBetween(new Car(10, "BMW", 1000), new Car(20, "Audi", 2000));
+        //
+        // foreach (var car in rangedCars)
+        //     Console.WriteLine($"{car} ");
+        // Console.WriteLine();
+        //
+
+        #endregion
 
         #endregion
     }
