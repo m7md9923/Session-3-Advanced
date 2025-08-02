@@ -211,6 +211,25 @@ class Program
 
         #endregion
         
+        #region Question 9
+
+        // Hashtable original = new()
+        // {
+        //     ["Youssef"] = 1,
+        //     ["Ahmed"] = 2,
+        //     ["Sayed"] = 3
+        // };
+        //
+        // Hashtable swapped = new();
+        // foreach (DictionaryEntry e in original)
+        //     swapped[e.Value] = e.Key;
+        //
+        // foreach (DictionaryEntry e in swapped)
+        //     Console.WriteLine($"{e.Key} => {e.Value}");
+
+        #endregion
+        
+        
         #endregion
     }
 }
