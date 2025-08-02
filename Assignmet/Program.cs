@@ -161,7 +161,29 @@ class Program
         // }
 
         #endregion
+
+        #region Question 6
         
+        StudentRegistry registry = new StudentRegistry();
+        
+        // registry.AddOrUpdate(102, "Alice");
+        // registry.AddOrUpdate(  7, "Bob");
+        // registry.AddOrUpdate(215, "Cara");
+        //
+        // registry.PrintAll();
+        //
+        // registry.AddOrUpdate(102, "Alicia");
+        //
+        // int lookup = 102;
+        // string name = registry.GetName(lookup);
+        // Console.WriteLine(name != null ? $"Student {lookup} is {name}" : $"No student with ID={lookup}");
+        //
+        // registry.Remove(7);
+        // registry.Remove(999);
+        //
+        // registry.PrintAll();
+
+        #endregion
         
         #endregion
     }
