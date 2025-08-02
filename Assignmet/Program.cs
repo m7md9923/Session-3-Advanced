@@ -49,7 +49,22 @@ class Program
         }
     }
 
-    
+    public static void PrintKeysWithMaxValue(Dictionary<string,int> table)
+    {
+        if (table == null || table.Count == 0)
+        {
+            Console.WriteLine("Key not found");
+            return;
+        }
+        int maxVal = table.Values.Max();
+        var maxKeys = table
+            .Where(kv => kv.Value == maxVal)
+            .Select(kv => kv.Key)
+            .ToList();
+        foreach (var key in maxKeys)
+            Console.WriteLine(key);
+    }
+
     
     #endregion
 
@@ -78,6 +93,20 @@ class Program
         #endregion
 
         #region Question 3
+        
+        // var scores = new Dictionary<string,int> {
+        //     ["mohamed"] = 91,
+        //     ["ahmed"]   = 87,
+        //     ["ali"]  = 95,
+        //     ["zaki"]  = 95
+        // };
+        //
+        // PrintKeysWithMaxValue(scores);
+
+
+        #endregion
+
+        #region Question 4
         
         // var dict = new Dictionary<string,string> {
         //     ["key1"] = "aa",
