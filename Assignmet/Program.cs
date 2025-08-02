@@ -267,6 +267,24 @@ class Program
 
         #endregion
         
+        #region Question 13
+        
+        // SortedList<string, int> sl = new()
+        // {
+        //     ["one"] = 1,
+        //     ["two"] = 2,
+        //     ["three"] = 3,
+        //     ["four"] = 4
+        // };
+        //
+        // foreach (var kv in sl)
+        // {
+        //     if (kv.Value % 2 == 0)
+        //         Console.WriteLine(kv.Key);
+        // }
+        
+        #endregion
+        
         
         #endregion
     }
