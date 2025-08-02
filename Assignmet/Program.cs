@@ -241,6 +241,21 @@ class Program
 
         #endregion
         
+        #region Question 11
+
+        // Dictionary<string, int> dict = new()
+        // {
+        //     ["apple"] = 1,
+        //     ["animal"] = 2,
+        //     ["airport"] = 3,
+        //     ["banana"] = 4
+        // };
+        // char targetChar = 'a';
+        // int count = dict.Keys.Count(k => k.StartsWith(targetChar));
+        // Console.WriteLine(count);
+
+        #endregion
+        
         
         #endregion
     }
