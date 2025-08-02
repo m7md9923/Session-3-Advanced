@@ -256,6 +256,17 @@ class Program
 
         #endregion
         
+        #region Question 12
+
+        // SortedSet<int> sorted = new() { 1, 3, 5, 7, 10 };
+        // int target = 4;
+        //
+        // List<int> result = sorted.Where(x => x > target).ToList();
+        // foreach (int x in result)
+        //     Console.WriteLine(x);
+
+        #endregion
+        
         
         #endregion
     }
