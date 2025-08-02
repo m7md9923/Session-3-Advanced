@@ -1,4 +1,6 @@
-﻿namespace Assignmet;
+﻿using System.Text;
+
+namespace Assignmet;
 
 class Program
 {
@@ -65,6 +67,33 @@ class Program
             Console.WriteLine(key);
     }
 
+    public static IList<IList<string>> GroupAnagrams(string[] strs) {
+        var map = new Dictionary<string, List<string>>(strs.Length);
+        foreach (var s in strs) {
+            int[] counts = new int[26];
+            foreach (char c in s)
+                counts[c - 'a']++;
+
+            var sb = new StringBuilder();
+            for (int i = 0; i < 26; i++) {
+                if (counts[i] > 0) {
+                    sb.Append((char)('a' + i));
+                    sb.Append(counts[i]);
+                }
+            }
+            string key = sb.ToString();
+
+            if (!map.ContainsKey(key))
+                map[key] = new List<string>();
+            map[key].Add(s);
+        }
+        var result = new List<IList<string>>(map.Count);
+        foreach (var group in map.Values)
+            result.Add(group);
+        
+        return result;
+    }
+
     
     #endregion
 
@@ -121,6 +150,18 @@ class Program
 
 
         #endregion
+
+        #region Question 5
+        
+        // var input = new[] { "eat", "tea", "tan", "ate", "nat", "bat" };
+        // var groups = GroupAnagrams(input);
+        //
+        // foreach (var group in groups) {
+        //     Console.WriteLine($"[{string.Join(", ", group)}]");
+        // }
+
+        #endregion
+        
         
         #endregion
     }
